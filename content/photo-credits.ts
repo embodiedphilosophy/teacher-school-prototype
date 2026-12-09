@@ -22,4 +22,5 @@ export const photoCredits: PhotoCredit[] = [
   { file: "departments/sanskrit", photographer: "Uday Ahir", source: "https://www.pexels.com/photo/close-up-of-hand-holding-ancient-sanskrit-text-37994572/", license: "Pexels License" },
   { file: "faculty/jacob-kyle", photographer: "Embodied Philosophy archive", source: "Supplied by Jacob Kyle", license: "Used with permission" },
   { file: "faculty/nikki-vilella", photographer: "Embodied Philosophy archive", source: "Supplied by Embodied Philosophy", license: "Used with permission" },
+  { file: "faculty/lauren-haythe", photographer: "Supplied by Jacob Kyle", source: "Supplied by Jacob Kyle", license: "Used with permission" },
 ];
