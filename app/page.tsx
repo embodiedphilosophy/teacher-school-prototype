@@ -25,7 +25,7 @@ export default function Home() {
       {/* 1 · HERO */}
       <section className="wrap" style={{ paddingTop: "clamp(48px, 7vw, 104px)", paddingBottom: "clamp(48px, 6vw, 88px)" }}>
         <div className="eyebrow" style={{ display: "flex", gap: 14, alignItems: "center", marginBottom: 28 }}><span className="live-dot" />Founding cohort · applications open</div>
-        <h1 className="d0" style={{ maxWidth: "15ch" }}>The 200-hour training was never meant to be <span className="it">the end.</span></h1>
+        <h1 className="d0" style={{ maxWidth: "15ch" }}>The 200-hour training model has never been <span className="it">sufficient.</span></h1>
         <div className="split" style={{ marginTop: "clamp(40px, 5vw, 72px)", alignItems: "end" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: 28, maxWidth: 520 }}>
             <p className="lede">Foundations, departments, specializations and a mentor who watches you teach. Built by master teachers for working teachers.</p>
