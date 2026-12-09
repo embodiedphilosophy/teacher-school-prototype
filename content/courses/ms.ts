@@ -1,7 +1,7 @@
 // PLACEHOLDER — Movement Science courses (invented).
 import { C } from "./types";
 export const ms = [
-  C("MS120", "Functional Anatomy for Teachers", 100, "core", "self", 3, true, true, "ansel-thackeray-obi", "Any time", 1, [], ["Foundations (core)", "Diploma", "YACEP continuing-education hours"],
+  C("MS120", "Functional Anatomy for Teachers", 100, "core", "self", 3, true, true, "lauren-haythe", "Any time", 1, [], ["Foundations (core)", "Diploma", "YACEP continuing-education hours"],
     "Anatomy for people who need to use it on Thursday. Eight self-paced modules cover joints, muscles and fascia as working hypotheses about movement rather than lists to memorise. Each module ends with a practical task: observe a movement, form a guess about what is happening, and say what would change your mind. We meet gently in a monthly live clinic where you bring a question. Skeletons are named, cadavers are not required, and the word 'misaligned' is retired from the vocabulary. You will finish able to explain what a body is doing in plain English and to say honestly where the evidence runs out.",
     [["What anatomy is for", "Reader introduction.", "List five anatomical claims you repeat; mark which you can source."],
      ["The spine and its reputation", "Short evidence review.", "Rewrite a spinal cue without threat language."],

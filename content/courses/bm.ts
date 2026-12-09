@@ -1,7 +1,7 @@
 // PLACEHOLDER — Breath & Meditation courses (invented).
 import { C } from "./types";
 export const bm = [
-  C("BM130", "Prāṇāyāma: Theory and Practice", 100, "core", "live", 2, true, true, "wren-halloran", "[19 Jan]", 1, [], ["Foundations (core)", "Teaching Meditation track (required)", "YACEP continuing-education hours"],
+  C("BM130", "Prāṇāyāma: Theory and Practice", 100, "core", "live", 2, true, true, "nikki-vilella", "[19 Jan]", 1, [], ["Foundations (core)", "Teaching Meditation track (required)", "YACEP continuing-education hours"],
     "Six weeks on the theory and practice of prāṇāyāma, taught with a stopwatch and a text. We read the classical sources on breath control alongside current respiratory physiology, then practise a small set of techniques with attention to dosage, contraindication and the all-important question of when to stop. Students learn to teach breath practices that can be halted at any moment without harm. The course is practical and unsentimental: we will not promise that any technique cures anything. Come ready to sit, to count and to be surprised by how little is required.",
     [["What breath control is for", "Reader introduction; selections from the Yoga Sūtra and Haṭhapradīpikā.", "Describe your current breath teaching in 150 words."],
      ["The mechanics of breathing", "Short physiology primer.", "Observe your own breathing for five minutes and report."],
