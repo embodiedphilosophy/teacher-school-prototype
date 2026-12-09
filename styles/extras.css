@@ -93,3 +93,13 @@ body{margin:0;background:var(--bg,#F4F1EA)}
 .dgrid{grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}
 .avatar{font-size:14px;letter-spacing:-.03em}
 .avatar.lg{font-size:24px}
+/* Mobile header: keep the menu button on screen however long the school name is */
+.nav-in .wordmark{min-width:0;flex-shrink:1}
+.nav-in .wordmark b{overflow:hidden;text-overflow:ellipsis}
+.nav-right{flex-shrink:0}
+@media (max-width:600px){
+  .nav-in .wordmark span:last-child{display:none}
+}
+@media (max-width:380px){
+  .nav-right .btn-primary{display:none}
+}
