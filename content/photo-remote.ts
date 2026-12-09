@@ -19,4 +19,5 @@ export const REMOTE_PHOTOS: Record<string, string> = {
   "departments/pedagogy": "https://images.unsplash.com/photo-1596496181871-9681eacf9764",
   "departments/therapeutics": "https://images.unsplash.com/photo-1646239646963-b0b9be56d6b5",
   "departments/sanskrit": "https://images.pexels.com/photos/37994572/pexels-photo-37994572.jpeg",
+  "manifesto/hero": "https://images.unsplash.com/photo-1736066330610-c102cab4e942",
 };

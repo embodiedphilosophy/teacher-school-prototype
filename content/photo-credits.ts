@@ -23,4 +23,5 @@ export const photoCredits: PhotoCredit[] = [
   { file: "faculty/jacob-kyle", photographer: "Embodied Philosophy archive", source: "Supplied by Jacob Kyle", license: "Used with permission" },
   { file: "faculty/nikki-vilella", photographer: "Embodied Philosophy archive", source: "Supplied by Embodied Philosophy", license: "Used with permission" },
   { file: "faculty/lauren-haythe", photographer: "Supplied by Jacob Kyle", source: "Supplied by Jacob Kyle", license: "Used with permission" },
+  { file: "manifesto/hero", photographer: "Austin (@austin_7792)", source: "https://unsplash.com/photos/a-group-of-people-sitting-in-front-of-a-blackboard-N8Z8s3n3qBk", license: "Unsplash License" },
 ];

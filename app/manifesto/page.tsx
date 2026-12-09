@@ -29,7 +29,7 @@ export default function Page() {
         <div className="eyebrow" style={{ marginBottom: 24 }}>Manifesto · by the founding faculty</div>
         <h1 className="d1" style={{ maxWidth: "18ch" }}>{lede.s.split(". ")[0]}. <span className="it">{lede.s.split(". ").slice(1).join(". ")}</span></h1>
       </section>
-      <Photo slot="manifesto/hero" bw ratio="21 / 8" priority sizes="100vw" alt="A crowded lecture hall in black and white, every seat taken, everyone writing" cap="a crowded lecture hall in black and white, or a fist of chalk at a blackboard." style={{ maxHeight: 520 }} />
+      <Photo slot="manifesto/hero" bw ratio="21 / 8" priority sizes="100vw" alt="A teacher at the blackboards in front of a full lecture room, in black and white" cap="a crowded lecture hall in black and white, or a fist of chalk at a blackboard." style={{ maxHeight: 520 }} />
       <article className="wrap prose" style={{ paddingTop: "clamp(48px, 6vw, 96px)", paddingBottom: "clamp(48px, 6vw, 96px)", maxWidth: 860 }}>
         {rest.map((b, i) => {
           if (b.t === "h") return <h2 key={i} className="d2">{b.s}</h2>;

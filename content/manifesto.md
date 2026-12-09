@@ -1,8 +1,6 @@
 <!-- PLACEHOLDER — this essay is a draft written for the prototype. The faculty signatures are fictional (except Jacob Kyle's name). -->
 Yoga is a living tradition of knowledge. It deserves an institution that teaches it like one.
 
-That sentence is the whole argument. The rest of this page is the small print.
-
 ## Why the industry needs this
 
 Every year, a great many people finish a 200-hour training, receive a certificate and are told they are teachers. They are not entirely wrong. They have learned a sequence, a vocabulary and the nerve to say "inhale" in front of strangers. What they have not been given is the thing every other serious discipline assumes: a long apprenticeship under people who can see what they are doing wrong.
