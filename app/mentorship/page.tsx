@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { Photo, AvatarImg } from "@/components/Photo";
 export const metadata: Metadata = { title: "Mentorship" };
 const arc: [string, string, string, number][] = [
-  ["WEEK 0", "Placement", "You join a pod and meet your master before the first course.", 0],
+  ["WEEK 0", "Placement", "You join a pod and meet your mentor before the first course.", 0],
   ["MONTHLY", "Pod meetings", "Cases, readings and your own classes, every month.", 0],
   ["EACH TERM", "Observed teaching", "A real class, written feedback, your written reply.", 0],
   ["YEAR 2–3", "Practicum", "Teaching observed by two faculty; a public capstone.", 0],
@@ -11,7 +11,7 @@ const arc: [string, string, string, number][] = [
   ["·", "Lead breakouts", "Run small-group work inside a master’s course.", 1],
   ["·", "Teaching Fellow", "Join the faculty. In time, take a pod of your own.", 1],
 ];
-const pillars = [["01", "The pod", "Four to six teachers and one master, together for the length of your credential. Placement by the faculty, with your request considered."], ["02", "Monthly meetings", "Ninety minutes, live. Case discussion, a shared reading, and each teacher’s question from their own classes."], ["03", "One-to-ones", "At least once a term with your master: your progress, your track, the teacher you are becoming."], ["04", "Observed teaching", "Each term you teach a real class, recorded or in the room. Your master writes it up. You reply in writing."]];
+const pillars = [["01", "The pod", "Four to six teachers and one mentor, together for the length of your credential. Placement by the faculty, with your request considered."], ["02", "Monthly meetings", "Ninety minutes, live. Case discussion, a shared reading, and each teacher’s question from their own classes."], ["03", "One-to-ones", "At least once a term with your master: your progress, your track, the teacher you are becoming."], ["04", "Observed teaching", "Each term you teach a real class, recorded or in the room. Your master writes it up. You reply in writing."]];
 export default function Page() {
   return (
     <>
@@ -40,7 +40,7 @@ export default function Page() {
           <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
             <div className="eyebrow">In the room</div>
             <h2 className="d2">Hands-on, with permission.</h2>
-            <p className="lede">Assisting is taught as a skill with consent built in: the question, the pause, the hand. Your master watches you do it, and tells you what they saw.</p>
+            <p className="lede">Assisting is taught as a skill with consent built in: the question, the pause, the hand. Your mentor watches you do it, and tells you what they saw.</p>
             <div><Link className="link arrow" href="/courses/AS240">Hands-on Assisting (AS240)</Link></div>
           </div>
         </div>

@@ -11,7 +11,7 @@ import { SCHOOL_NAME } from "@/content/config";
 const rows = [
   ["Who it admits", "Anyone", "Teachers with prior training and two years teaching"],
   ["Structure", "One intensive, then nothing", "Foundations, departments, electives, a specialization"],
-  ["Mentorship", "Ends at graduation", "A master and a pod for the whole path"],
+  ["Mentorship", "Ends at graduation", "A mentor and a pod for the whole path"],
   ["Your teaching", "Rarely observed", "Observed every term, with written feedback"],
   ["Texts & tradition", "A weekend module", "A department, taught from the sources"],
 ];
@@ -113,15 +113,7 @@ export default function Home() {
       <section className="wrap sec">
         <div className="split" style={{ alignItems: "center" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
-            <Photo slot="home/mentorship" ratio="5 / 4" alt="Two people at a café table; one annotates the other’s notebook" cap="two people at a café table, one annotating the other’s notebook." />
-            <div style={{ position: "relative", aspectRatio: "1 / 1", maxWidth: 360, width: "100%", border: "1px solid var(--rule)", borderRadius: "50%", alignSelf: "center" }} aria-label="A pod: one master teacher and five teachers" role="img">
-              <div style={{ position: "absolute", inset: "18%", border: "1px dashed var(--rule-2)", borderRadius: "50%" }} />
-              <div style={{ position: "absolute", left: "50%", top: "50%", transform: "translate(-50%, -50%)", width: "30%", aspectRatio: "1", borderRadius: "50%", background: "var(--accent)", color: "var(--accent-ink)", display: "grid", placeItems: "center", textAlign: "center", fontFamily: "var(--f-serif), Georgia, serif", fontSize: 15, lineHeight: 1.1 }}>Master<br />teacher</div>
-              {[["A", { left: "50%", top: "4%", transform: "translateX(-50%)" }], ["B", { right: "6%", top: "30%" }], ["C", { right: "18%", bottom: "8%" }], ["D", { left: "18%", bottom: "8%" }], ["E", { left: "6%", top: "30%" }]].map(([l, st]) => (
-                <div key={l as string} className="avatar" style={{ position: "absolute", width: 52, height: 52, ...(st as object) }}>{l as string}</div>
-              ))}
-              <span className="eyebrow" style={{ position: "absolute", left: 0, bottom: -26 }}>One pod · five teachers</span>
-            </div>
+            <Photo slot="home/mentorship" ratio="5 / 4" alt="One person writing notes in a notebook at a table, with another person across from them" cap="two people at a table, one writing notes." />
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
             <div className="eyebrow">Mentorship</div>
