@@ -47,7 +47,7 @@ export default function Home() {
           <div className="split" style={{ alignItems: "start" }}>
             <div>
               <div className="eyebrow" style={{ color: "#A69E90", marginBottom: 24 }}>The problem</div>
-              <h2 className="d1">More than ten thousand new yoga teachers register with Yoga Alliance every year, and that counts only the ones who register. Few are ever mentored. <span className="it" style={{ color: "#FF8A6B" }}>We think that’s a problem.</span></h2>
+              <h2 className="d1">Thousands of new yoga teachers register every year. Few are ever mentored. <span className="it" style={{ color: "#FF8A6B" }}>We think that’s a problem.</span></h2>
             </div>
             <div style={{ display: "flex", flexDirection: "column", paddingTop: 8 }}>
               <div className="eyebrow" style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 16, paddingBottom: 12, borderBottom: "1px solid #3A362F" }}>
