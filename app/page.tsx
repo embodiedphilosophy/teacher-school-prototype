@@ -125,10 +125,10 @@ export default function Home() {
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
             <div className="eyebrow">Mentorship</div>
-            <h2 className="d2">Every student is placed in a pod of four to six teachers with a master.</h2>
+            <h2 className="d2">Every student is placed in a pod of four to six teachers with a mentor.</h2>
             <p className="lede">You will be observed, challenged and accompanied. Monthly pod meetings, one-to-ones each term, and observed teaching with written feedback, from your first course to your capstone. Mentorship isn’t a perk. It’s the whole point.</p>
             <figure style={{ margin: 0, paddingTop: 24, borderTop: "2px solid var(--ink)" }}>
-              <blockquote className="serif it" style={{ margin: 0, fontSize: 26, lineHeight: 1.25, fontWeight: 300 }}>“Nobody improves from being told they were wonderful.”</blockquote>
+              <blockquote className="serif it" style={{ margin: 0, fontSize: 26, lineHeight: 1.25, fontWeight: 300 }}>“Very few people can improve their craft without mentorship and constructive feedback.”</blockquote>
               <figcaption className="pq-attr" style={{ marginTop: 14 }}>{mentor.name} · Founding faculty, Teaching &amp; Pedagogy</figcaption>
             </figure>
             <div><Link className="link arrow" href="/mentorship">How mentorship works</Link></div>

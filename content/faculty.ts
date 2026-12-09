@@ -63,7 +63,7 @@ const facultyList: Faculty[] = [
     lineage: "Adult-education researcher; thirty years training yoga teachers across Europe.",
     bio: "Tamsin Achterberg came to yoga from adult-education research and has never quite left the staff room. She has designed and observed teacher trainings across the Netherlands, Germany and the UK, and has watched more than four thousand classes with a pencil in her hand. She chairs Teaching & Pedagogy and leads the school’s observation and feedback programme, where every student is seen teaching every term. She believes feedback is a craft that can be taught, that most trainings skip it and that a teacher who has never been watched cannot yet be said to teach. She is direct, funny and kind in about that order, and answers every email within a day.",
     areas: ["Observation and feedback", "Course design", "How adults learn", "Teacher education", "Running a room"], podOpen: 0, podSize: 5, podMeets: "[Tuesdays 17:00 Amsterdam]",
-    quote: "Nobody improves from being told they were wonderful.",
+    quote: "Very few people can improve their craft without mentorship and constructive feedback.",
     writing: [{ kind: "Handbook", title: "The Pencil and the Room: A Guide to Watching Teachers", note: "Handbook" }, { kind: "Essay", title: "Your 200-Hour Certificate Is a Learner’s Permit", note: "Essay" }], photo: "faculty/tamsin-achterberg" },
   { slug: "noor-bellweather", name: "Noor Bellweather", ini: "NB", dept: "TP", k: "tp", role: "Faculty", city: "Toronto",
     lineage: "Community-studio owner turned teacher educator; trained in trauma-informed facilitation.",

@@ -19,7 +19,7 @@ export default function Page() {
         <div className="eyebrow" style={{ marginBottom: 24 }}>Mentorship &amp; apprenticeship</div>
         <h1 className="d0" style={{ maxWidth: "14ch" }}>You will be <span className="it">observed.</span></h1>
         <div className="split" style={{ marginTop: 48, alignItems: "end" }}>
-          <p className="lede">Every student is placed in a pod of four to six teachers with a master. Mentorship isn’t a perk. It’s the whole point: you will be observed, challenged and accompanied, from your first course to your capstone, and beyond it if you choose to apprentice.</p>
+          <p className="lede">Every student is placed in a pod of four to six teachers with a mentor. Mentorship isn’t a perk. It’s the whole point: you will be observed, challenged and accompanied, from your first course to your capstone, and beyond it if you choose to apprentice.</p>
           <Photo slot="mentorship/hero" ratio="16 / 9" priority alt="Two men in conversation across a café table" cap="a master gives feedback after class, notebook open. Real room." />
         </div>
       </section>
