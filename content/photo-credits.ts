@@ -20,4 +20,6 @@ export const photoCredits: PhotoCredit[] = [
   { file: "departments/pedagogy", photographer: "Jeswin Thomas", source: "https://unsplash.com/photos/woman-in-white-and-red-polka-dot-long-sleeve-shirt-2Q3Ivd-HsaM", license: "Unsplash License" },
   { file: "departments/therapeutics", photographer: "Samantha Sheppard", source: "https://unsplash.com/photos/a-yoga-mat-with-two-blocks-on-top-of-it-b8Q5fHBsyik", license: "Unsplash License" },
   { file: "departments/sanskrit", photographer: "Uday Ahir", source: "https://www.pexels.com/photo/close-up-of-hand-holding-ancient-sanskrit-text-37994572/", license: "Pexels License" },
+  { file: "faculty/jacob-kyle", photographer: "Embodied Philosophy archive", source: "Supplied by Jacob Kyle", license: "Used with permission" },
+  { file: "faculty/nikki-vilella", photographer: "Embodied Philosophy archive", source: "Supplied by Embodied Philosophy", license: "Used with permission" },
 ];
