@@ -8,7 +8,7 @@ const links = [["/curriculum", "Curriculum"], ["/faculty", "Faculty"], ["/mentor
 
 export function Wordmark() {
   return (
-    <Link className="wordmark" href="/"><span className="sq"><i></i></span><b>{SCHOOL_NAME}</b><span>Placeholder</span></Link>
+    <Link className="wordmark" href="/"><span className="sq"><i></i></span><b>{SCHOOL_NAME}</b><span>Working title</span></Link>
   );
 }
 
