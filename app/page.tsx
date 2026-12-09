@@ -47,7 +47,7 @@ export default function Home() {
           <div className="split" style={{ alignItems: "start" }}>
             <div>
               <div className="eyebrow" style={{ color: "#A69E90", marginBottom: 24 }}>The problem</div>
-              <h2 className="d1">Thousands of new teachers qualify every year. Few are ever mentored. <span className="it" style={{ color: "#FF8A6B" }}>We think that’s the problem.</span></h2>
+              <h2 className="d1">Thousands of new teachers qualify every year. Few are ever mentored. <span className="it" style={{ color: "#FF8A6B" }}>We think that’s a problem.</span></h2>
             </div>
             <div style={{ display: "flex", flexDirection: "column", paddingTop: 8 }}>
               <div className="eyebrow" style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 16, paddingBottom: 12, borderBottom: "1px solid #3A362F" }}>
@@ -68,7 +68,7 @@ export default function Home() {
         <div className="sec-head">
           <div style={{ maxWidth: 760 }}>
             <div className="eyebrow" style={{ marginBottom: 18 }}>The model</div>
-            <h2 className="d2">Four steps. Each one earned, none of them a weekend.</h2>
+            <h2 className="d2">A curriculum and methodology, from foundations to fellowship.</h2>
           </div>
           <Link className="link arrow" href="/curriculum">How the curriculum works</Link>
         </div>
@@ -81,7 +81,7 @@ export default function Home() {
         <div className="sec-head">
           <div style={{ maxWidth: 720 }}>
             <div className="eyebrow" style={{ marginBottom: 18 }}>Seven departments</div>
-            <h2 className="d2">Yoga is not one subject. We teach it as seven.</h2>
+            <h2 className="d2">Yoga has never been just one thing. Not in its ancient past, nor in its present.</h2>
           </div>
           <Link className="link arrow" href="/catalog">Browse the full catalog</Link>
         </div>
