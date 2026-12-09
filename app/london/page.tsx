@@ -14,7 +14,7 @@ export default function Page() {
         <h1 className="d0" style={{ maxWidth: "12ch" }}>A school needs <span className="it">a room.</span></h1>
         <div className="split" style={{ marginTop: 40, alignItems: "end" }}>
           <p className="lede">We start online because that is where our students are. We end in London because that is where a school becomes a place: brick, steel, a long table and a shelf of books that people actually take down.</p>
-          <Photo slot="london/warehouse" ratio="4 / 3" priority alt="The interior of a brick warehouse with steel-framed windows and timber floors" cap="a warehouse interior: brick, steel, timber." />
+          <Photo slot="london/warehouse" ratio="4 / 3" priority alt="Sunlight streaming into an empty warehouse with tall windows and columns" cap="a warehouse interior: brick, steel, timber." />
         </div>
       </section>
       <section style={{ borderTop: "2px solid var(--ink)" }}>
@@ -24,7 +24,7 @@ export default function Page() {
       </section>
       <section className="wrap sec">
         <div className="split" style={{ alignItems: "center" }}>
-          <Photo slot="london/rooftops" ratio="3 / 2" alt="Overcast rooftops and chimney stacks across a city, with no landmarks in view" cap="overcast city rooftops. City-generic, no landmarks." />
+          <Photo slot="london/rooftops" ratio="3 / 2" alt="Tiled rooftops and chimney stacks under a pale sky, seen through window bars" cap="overcast city rooftops. City-generic, no landmarks." />
           <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
             <div className="eyebrow">The campus we want</div>
             <h2 className="d2">Plain, bright, a bit worn.</h2>

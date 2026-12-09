@@ -20,7 +20,7 @@ export default function Page() {
         <h1 className="d0" style={{ maxWidth: "14ch" }}>You will be <span className="it">observed.</span></h1>
         <div className="split" style={{ marginTop: 48, alignItems: "end" }}>
           <p className="lede">Every student is placed in a pod of four to six teachers with a master. Mentorship isn’t a perk. It’s the whole point: you will be observed, challenged and accompanied, from your first course to your capstone, and beyond it if you choose to apprentice.</p>
-          <Photo slot="mentorship/hero" ratio="16 / 9" priority alt="Two people at a café table; one annotates the other’s notebook" cap="a master gives feedback after class, notebook open. Real room." />
+          <Photo slot="mentorship/hero" ratio="16 / 9" priority alt="Two men in conversation across a café table" cap="a master gives feedback after class, notebook open. Real room." />
         </div>
       </section>
 
@@ -36,7 +36,7 @@ export default function Page() {
 
       <section className="wrap" style={{ paddingBottom: "clamp(56px,7vw,96px)" }}>
         <div className="split" style={{ alignItems: "center" }}>
-          <Photo slot="mentorship/assisting" ratio="4 / 3" alt="A teacher’s hand on a student’s shoulder blade, adjusting a pose, in a timber-floored studio" cap="a hand on a shoulder blade, adjusting a real body." />
+          <Photo slot="mentorship/assisting" ratio="4 / 3" alt="A yoga teacher assisting a student in a class, in black and white" cap="a hand on a shoulder blade, adjusting a real body." />
           <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
             <div className="eyebrow">In the room</div>
             <h2 className="d2">Hands-on, with permission.</h2>

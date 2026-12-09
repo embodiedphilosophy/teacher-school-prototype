@@ -11,8 +11,8 @@ import { CourseCard, FacultyCard } from "@/components/Cards";
 export function generateStaticParams() { return departments.map((d) => ({ slug: d.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> { const d = deptBySlug((await params).slug); return { title: d?.name ?? "Department" }; }
 const ALT: Record<string, string> = {
-  pt: "Used paperbacks stacked beside an espresso on a worn wooden table", as: "A timber studio floor with mismatched mats laid out", ms: "A skeleton model in a classroom beside a window", bm: "A person sitting still by a steel-framed window at dawn",
-  tp: "A teacher writing on a whiteboard in front of a seated group", th: "A one-to-one session with a chair and blocks in a quiet room", sk: "Devanāgarī script on an old page",
+  pt: "An open book beside a latte on a wooden café table", as: "Sunlight falling across a timber floor in a large industrial room", ms: "A skeleton model, in black and white", bm: "Round meditation cushions on the floor of a hall with lattice windows",
+  tp: "A teacher writing notes on a whiteboard", th: "Two cork blocks on a yoga mat", sk: "A hand holding open a book of Devanāgarī script",
 };
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const d = deptBySlug((await params).slug); if (!d) notFound();

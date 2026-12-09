@@ -60,10 +60,10 @@ export default function Page() {
         <div className="wrap sec-sm">
           <div className="eyebrow" style={{ color: "#A69E90", marginBottom: 18 }}>What we read</div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(240px, 100%), 1fr))", gap: 16 }}>
-            <Photo slot="curriculum/paperbacks" ratio="4 / 5" alt="A stack of battered paperbacks on a wooden table" cap="battered paperbacks, spines cracked." />
-            <Photo slot="curriculum/annotated" ratio="4 / 5" alt="A page marked up in pencil with marginal notes" cap="a marked-up page, pencil in the margins." bw />
-            <Photo slot="curriculum/manuscript" ratio="4 / 5" alt="A Devanāgarī manuscript page" cap="a Sanskrit manuscript page." />
-            <Photo slot="curriculum/bookstore" ratio="4 / 5" alt="A narrow aisle in a used bookstore" cap="a used-bookstore aisle." />
+            <Photo slot="curriculum/paperbacks" ratio="4 / 5" alt="A stack of worn paperbacks" cap="battered paperbacks, spines cracked." />
+            <Photo slot="curriculum/annotated" ratio="4 / 5" alt="A book page heavily marked up with underlining and marginal notes" cap="a marked-up page, pencil in the margins." bw />
+            <Photo slot="curriculum/manuscript" ratio="4 / 5" alt="Hands turning the pages of an old Devanāgarī manuscript" cap="a Sanskrit manuscript page." />
+            <Photo slot="curriculum/bookstore" ratio="4 / 5" alt="A person sitting between tall shelves in a used bookstore" cap="a used-bookstore aisle." />
           </div>
         </div>
       </section>

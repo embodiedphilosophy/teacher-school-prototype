@@ -5,9 +5,9 @@ import Image from "next/image";
 export function photoExists(slot: string) {
   return PHOTOS.includes(slot) || slot in REMOTE_PHOTOS;
 }
-/** Local file if there is one, otherwise the Unsplash URL. */
+/** Local file if there is one, otherwise the Unsplash or Pexels URL. */
 export function photoSrc(slot: string) {
-  return PHOTOS.includes(slot) ? `/images/${slot}.jpg` : `${REMOTE_PHOTOS[slot]}?auto=format&fit=crop&w=2000&q=80`;
+  return PHOTOS.includes(slot) ? `/images/${slot}.jpg` : REMOTE_PHOTOS[slot].includes("pexels.com") ? `${REMOTE_PHOTOS[slot]}?auto=compress&cs=tinysrgb&w=2000` : `${REMOTE_PHOTOS[slot]}?auto=format&fit=crop&w=2000&q=80`;
 }
 type P = { slot: string; alt: string; ratio?: string; cap?: string; priority?: boolean; sizes?: string; bw?: boolean; className?: string; style?: React.CSSProperties; scrim?: boolean };
 /** A graded photograph. If the file isn't in /public/images yet, the grey placeholder shows with its caption. */
