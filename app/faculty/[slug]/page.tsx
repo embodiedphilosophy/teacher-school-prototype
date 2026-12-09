@@ -55,8 +55,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
               <h3 className="eyebrow" style={{ color: "var(--ink)" }}>Lineage &amp; training</h3>
               <ul style={{ margin: 0, padding: 0, listStyle: "none" }}>
-                {(f.real
-                  ? ["DPhil candidate, Oxford (AMES)", "MPhil, Oxford · MA, The New School · MSc, LSE", "Contemplative lineage through Paul Muller-Ortega", "Founding Director, Embodied Philosophy"]
+                {(f.credentials
+                  ? f.credentials
                   : [f.lineage, `Based in ${f.city}`, `${d.name}, ${f.role === "Chair" ? "Chair" : "Faculty"}`]
                 ).map((x, i, a) => <li key={x} style={{ padding: "12px 0", borderTop: "1px solid var(--rule)", borderBottom: i === a.length - 1 ? "1px solid var(--rule)" : 0 }}>{x}</li>)}
               </ul>
@@ -72,14 +72,14 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <div className="g-auto">{cs.map((c) => <CourseCard key={c.code} c={c} showType />)}</div>
           </div>
 
-          <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
+          {f.writing.length > 0 && <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
             <h2 className="d3" style={{ marginBottom: 16 }}>Selected writing &amp; recordings</h2>
             {f.writing.map((w, i, a) => (
               <div key={w.title} style={{ display: "grid", gridTemplateColumns: "120px 1fr auto", gap: 20, padding: "18px 0", borderTop: "1px solid var(--rule)", borderBottom: i === a.length - 1 ? "1px solid var(--rule)" : 0, alignItems: "baseline" }}>
                 <span className="mono small">{w.kind}</span><span className="d4">{w.title}</span><span className="small">{w.note}</span>
               </div>
             ))}
-          </div>
+          </div>}
         </div>
 
         <aside style={{ flex: "1 1 320px", maxWidth: 400, display: "flex", flexDirection: "column", gap: 16 }}>

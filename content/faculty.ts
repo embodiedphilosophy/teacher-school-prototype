@@ -1,9 +1,9 @@
-// PLACEHOLDER — every faculty member except Jacob Kyle is fictional. Names, bios, quotes and writing titles are invented.
+// PLACEHOLDER — every faculty member except Jacob Kyle, Nikki Vilella and Lauren Haythe is fictional. Names, bios, quotes and writing titles are invented.
 export type Writing = { kind: string; title: string; note: string };
 export type Faculty = {
   slug: string; name: string; ini: string; dept: string; k: string; role: "Chair" | "Faculty"; city: string;
   lineage: string; bio: string; areas: string[]; podOpen: number; podSize: number; podMeets: string;
-  quote?: string; writing: Writing[]; photo: string; real?: boolean;
+  quote?: string; writing: Writing[]; photo: string; real?: boolean; credentials?: string[];
 };
 export const faculty: Faculty[] = [
   { slug: "jacob-kyle", name: "Jacob Kyle", ini: "JK", dept: "PT", k: "pt", role: "Chair", city: "London", real: true,
@@ -16,7 +16,25 @@ export const faculty: Faculty[] = [
       { kind: "Journal", title: "Essays in Tarka", note: "Editor" },
       { kind: "Podcast", title: "CHITHEADS", note: "Host" },
       { kind: "Essays", title: "jacobkyle.com", note: "Substack" },
-    ], photo: "faculty/jacob-kyle" },
+    ], photo: "faculty/jacob-kyle",
+    credentials: ["DPhil candidate, Oxford (AMES)", "MPhil, Oxford · MA, The New School · MSc, LSE", "Contemplative lineage through Paul Muller-Ortega", "Founding Director, Embodied Philosophy"] },
+  { slug: "nikki-vilella", name: "Nikki Vilella", ini: "NV", dept: "AS", k: "as", role: "Faculty", city: "New York", real: true,
+    lineage: "Kula Flow; teaching at Kula Yoga Project, New York, since 2005.",
+    bio: "Nikki Vilella has taught at Kula Yoga Project in New York since 2005 and is now its co-director. In 2010 she opened Kula Williamsburg with Schuyler Grant. She leads Kula’s 200-hour teacher training and co-leads its 75-hour advanced training on the art of teaching Kula-style yoga, and she guest teaches on trainings across the United States. She is known for her sequencing and her hands-on adjustments, and for classes that combine precise physical instruction with intention and space. She has written for Yoga Journal and has been named one of the 100 most influential yoga teachers in America.",
+    areas: ["Sequencing", "Hands-on adjustments", "Kula Flow", "Precise physical instruction", "Teacher training"],
+    podOpen: 2, podSize: 5, podMeets: "[Mondays 18:30 New York]",
+    writing: [
+      { kind: "Magazine", title: "Yoga Journal", note: "Contributor" },
+      { kind: "Podcast", title: "CHITHEADS: Yoga World, Past, Present, Future", note: "Guest" },
+    ], photo: "faculty/nikki-vilella",
+    credentials: ["Co-director, Kula Yoga Project, New York", "Lead trainer, Kula 200-hour teacher training", "Co-leader, Kula 75-hour advanced training", "Teaching at Kula since 2005"] },
+  { slug: "lauren-haythe", name: "Lauren Haythe", ini: "LH", dept: "MS", k: "ms", role: "Faculty", city: "New York & the Catskills", real: true,
+    lineage: "Kinesis Myofascial Integration under Tom Myers; doctorate in acupuncture.",
+    bio: "Lauren Haythe is a bodyworker and acupuncturist who teaches applied anatomy on yoga teacher trainings across the United States. Born in London, she studied psychology in Boston and came to structural work after Kinesis Myofascial Integration (KMI) eased her own chronic back pain. She trained as a KMI practitioner with Tom Myers and James Earls, completed human dissections with Myers and Todd Garcia, and studied orthopaedic pain management and visceral manipulation with the Barral Institute. She is a licensed massage therapist in New York, a graduate of the Swedish Institute, and holds a doctorate in acupuncture from Pacific College. A registered yoga teacher herself, she brings Western anatomy and the principles of Chinese and Japanese medicine to bear on the same body, and co-leads Kula’s advanced training with Nikki Vilella in the Catskills.",
+    areas: ["Applied anatomy", "Fascia and structural integration", "Pain and the back", "Acupuncture and East Asian medicine", "Anatomy from dissection"],
+    podOpen: 3, podSize: 5, podMeets: "[Thursdays 18:00 New York]",
+    writing: [], photo: "faculty/lauren-haythe",
+    credentials: ["Doctorate of Acupuncture, Pacific College, New York", "Certified KMI practitioner (Tom Myers)", "Licensed massage therapist, New York (Swedish Institute)", "Human dissection with Tom Myers and Todd Garcia"] },
   { slug: "odalys-renquist", name: "Odalys Renquist", ini: "OR", dept: "AS", k: "as", role: "Chair", city: "Brooklyn",
     lineage: "Trained in a Mysore-derived method, then twenty years of unlearning it in a basement studio.",
     bio: "Odalys Renquist has taught āsana in Brooklyn since the late 1990s, first in borrowed church halls and then in a basement with eleven mismatched mats. She came to the practice through dance and stayed because nobody could agree on what a cue meant. Her teaching is a long, affectionate argument with received method: where did that instruction come from, who did it serve, and what happens if we say something plainer? She chairs Āsana & Method, runs the school’s assisting lab and insists that every adjustment begin with a question. She has trained teachers on three continents and still teaches a Thursday morning class with a rule that nobody may say 'just'.",
