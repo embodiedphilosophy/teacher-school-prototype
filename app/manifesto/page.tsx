@@ -19,6 +19,9 @@ function parse(md: string) {
   }
   flush(); return blocks;
 }
+function rich(s: string) {
+  return s.split(/(\*[^*]+\*)/g).map((part, i) => part.startsWith("*") && part.endsWith("*") && part.length > 2 ? <em key={i}>{part.slice(1, -1)}</em> : part);
+}
 export default function Page() {
   const blocks = parse(fs.readFileSync(path.join(process.cwd(), "content", "manifesto.md"), "utf8"));
   const [lede, ...rest] = blocks;
@@ -33,9 +36,9 @@ export default function Page() {
       <article className="wrap prose" style={{ paddingTop: "clamp(48px, 6vw, 96px)", paddingBottom: "clamp(48px, 6vw, 96px)", maxWidth: 860 }}>
         {rest.map((b, i) => {
           if (b.t === "h") return <h2 key={i} className="d2">{b.s}</h2>;
-          if (b.t === "q") return <blockquote key={i} className="pq" style={{ margin: "56px 0", paddingLeft: 24, borderLeft: "4px solid var(--accent)" }}>“{b.s}”</blockquote>;
+          if (b.t === "q") return <blockquote key={i} className="pq" style={{ margin: "56px 0", paddingLeft: 24, borderLeft: "4px solid var(--accent)" }}>“{rich(b.s)}”</blockquote>;
           const cls = firstPara ? "dropcap" : undefined; firstPara = false;
-          return <p key={i} className={cls}>{b.s}</p>;
+          return <p key={i} className={cls}>{rich(b.s)}</p>;
         })}
       </article>
       <section style={{ background: "var(--paper-2)", borderTop: "1px solid var(--rule)" }}>
