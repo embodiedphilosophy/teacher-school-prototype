@@ -71,7 +71,7 @@ export default function Page() {
       <section style={{ background: "var(--paper-2)", borderBottom: "1px solid var(--rule)" }}>
         <div className="wrap sec-sm">
           <div className="split" style={{ alignItems: "start" }}>
-            <div><div className="eyebrow" style={{ marginBottom: 18 }}>Where it happens</div><h2 className="d2">Online first. Then London.</h2></div>
+            <div><div className="eyebrow" style={{ marginBottom: 18 }}>Where it happens</div><h2 className="d2">We begin with cohorts online, while a London home is in the works.</h2></div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: 0, borderTop: "2px solid var(--ink)" }}>
               <div style={{ padding: "18px 18px 0 0" }}><div className="mono small">YEAR 1–2</div><div className="d4" style={{ margin: "8px 0 6px" }}>Online cohorts</div><p className="small">Live seminars across UK and US hours, pods on video, observed teaching by recording.</p></div>
               <div style={{ padding: "18px 18px 0", borderLeft: "1px solid var(--rule)" }}><div className="mono small">YEAR 2</div><div className="d4" style={{ margin: "8px 0 6px" }}>London residencies</div><p className="small">Pop-up intensives for practicum, assisting and in-person observation.</p></div>
