@@ -43,7 +43,7 @@ We commit to pay and treat our faculty like colleagues, to publish how the schoo
 
 We commit to being small enough to know your name. If we ever aren't, we will say so and stop admitting people until we are.
 
-> Mentorship isn't a perk. It's the whole point.
+> Mentorship shouldn't be a luxury but a central pillar of our pedagogy.
 
 ## What a teacher is
 
