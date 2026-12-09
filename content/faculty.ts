@@ -5,7 +5,7 @@ export type Faculty = {
   lineage: string; bio: string; areas: string[]; podOpen: number; podSize: number; podMeets: string;
   quote?: string; writing: Writing[]; photo: string; real?: boolean; credentials?: string[];
 };
-export const faculty: Faculty[] = [
+const facultyList: Faculty[] = [
   { slug: "jacob-kyle", name: "Jacob Kyle", ini: "JK", dept: "PT", k: "pt", role: "Chair", city: "London", real: true,
     lineage: "Kashmir Śaiva philosophy; DPhil candidate, Oxford. Lineage through Paul Muller-Ortega.",
     bio: "Jacob Kyle is a scholar-practitioner working at the intersection of Kashmir Śaiva philosophy, Indian epistemology, aesthetic theory and contemplative pedagogy. His doctoral research at Oxford, Manifesting Authority: Prasiddhi, Pramāṇa, and Aesthetic Reason in Utpaladeva and Abhinavagupta, asks how a tradition’s claims come to count as knowledge. He has taught teachers since 2015 and brings the seminar room into the practice room, and back again.",
@@ -90,5 +90,8 @@ export const faculty: Faculty[] = [
     quote: "Read the footnote. The footnote is where the author argues with himself.",
     writing: [{ kind: "Article", title: "Who Was Patañjali Arguing With?", note: "Article" }, { kind: "Essay", title: "Reading Abhinavagupta Without Getting Lost", note: "Essay" }], photo: "faculty/cormac-itzkowitz" },
 ];
+// Listed by last name, the real faculty first, then the placeholder faculty.
+const lastName = (f: Faculty) => f.name.split(" ").slice(-1)[0];
+export const faculty: Faculty[] = [...facultyList].sort((a, b) => Number(!!b.real) - Number(!!a.real) || lastName(a).localeCompare(lastName(b)));
 export const facultyBySlug = (s: string) => faculty.find((f) => f.slug === s);
 export const chairOf = (code: string) => faculty.find((f) => f.dept === code && f.role === "Chair")!;

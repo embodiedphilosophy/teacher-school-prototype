@@ -17,7 +17,7 @@ const rows = [
 ];
 
 export default function Home() {
-  const strip = ["jacob-kyle", "nikki-vilella", "lauren-haythe", "odalys-renquist"].map((s) => facultyBySlug(s)!);
+  const strip = ["lauren-haythe", "jacob-kyle", "nikki-vilella", "odalys-renquist"].map((s) => facultyBySlug(s)!);
   const ce = ["PT101", "BM130", "MS120"].map((c) => courses.find((x) => x.code === c)!);
   const mentor = facultyBySlug("tamsin-achterberg")!;
   return (
